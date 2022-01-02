@@ -1,7 +1,7 @@
 # Road Map
 Some of the stuff that will be covered in the feature, feel free to make a PR or add any suggestions 
 
-- [ ] Deployments 
+- [x] Deployments 
 - [ ] Ingress
 - [ ] Volumes
 - [ ] ConfigMaps
