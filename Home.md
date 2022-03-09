@@ -5,5 +5,5 @@ Some of the stuff that will be covered in the feature, feel free to make a PR or
 - [x] Ingress
 - [x] Volumes
 - [x] ConfigMaps
-- [ ] Secrets
+- [x] Secrets
 - [ ] NameSpaces
