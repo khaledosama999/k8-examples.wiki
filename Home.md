@@ -6,4 +6,4 @@ Some of the stuff that will be covered in the feature, feel free to make a PR or
 - [x] Volumes
 - [x] ConfigMaps
 - [x] Secrets
-- [ ] NameSpaces
+- [x] NameSpaces
